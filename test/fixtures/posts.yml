@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: Alice's secret
+  body: I love Ruby on Rails.
+  user: one
+
+two:
+  title: David's secret
+  body: I am learning software engineering.
+  user: two
